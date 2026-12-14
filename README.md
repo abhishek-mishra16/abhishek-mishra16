@@ -1,3 +1,17 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:6A00F5,100:00D9FF&height=200&section=header&text=Abhishek%20Mishra&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%"/>
+
+<img src="https://github.com/abhishek-mishra16.png"
+width="150"
+alt="Abhishek Mishra"
+style="border-radius:50%;"/>
+
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00D9FF&center=true&vCenter=true&width=600&lines=Student+Developer;Full+Stack+Developer;Exploring+Artificial+Intelligence;Building+Something+Awesome"/>
+
+</div>
 \<div align="center">
 
 \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090014,40:6A00F5,100:00D9FF&height=200&section=header&text=Abhishek%20Mishra&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38](https://capsule-render.vercel.app/api?type=waving\&color=0:090014,40:6A00F5,100:00D9FF\&height=200\&section=header\&text=Abhishek%20Mishra\&fontSize=48\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38)" width="100%"/>

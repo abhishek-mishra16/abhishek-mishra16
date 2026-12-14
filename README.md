@@ -203,19 +203,41 @@ An interactive vocabulary learning platform.
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Analytics Dashboard
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abhishek-mishra16&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090014&title_color=BB86FC&icon_color=00D9FF&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=abhishek-mishra16&show_icons=true&count_private=true&include_all_commits=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=BB86FC&text_color=FFFFFF" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-mishra16&layout=compact&theme=tokyonight&hide_border=true&bg_color=090014&title_color=BB86FC&text_color=FFFFFF"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhishek-mishra16&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=FFFFFF" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=abhishek-mishra16&theme=tokyonight&hide_border=true&background=090014&ring=BB86FC&fire=00D9FF"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=abhishek-mishra16&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=BB86FC&currStreakLabel=00D9FF" />
 
 </div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=abhishek-mishra16&theme=discord&no-frame=true&no-bg=true&margin-w=5&column=6" width="100%"/>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-mishra16&bg_color=0D1117&color=00D9FF&line=BB86FC&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
 
 ---
 

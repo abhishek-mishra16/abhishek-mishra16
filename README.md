@@ -106,76 +106,121 @@ I enjoy building modern web applications, exploring emerging technologies and tu
 
 ## 🚀 Featured Projects
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" align="center">
 
-### 🛡️ ScamShield
-**Backend API for Scam Detection & Prevention**
+<h3>🛡️ ScamShield</h3>
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/BACKEND-Project-8A2BE2?style=for-the-badge"/>
+
+<p>Backend API focused on scam detection and prevention.</p>
+
+<img src="https://skillicons.dev/icons?i=nodejs,prisma,postgres"/>
+
+<br/><br/>
 
 <a href="https://github.com/abhishek-mishra16/ScamSheild-backend">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore_Project-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
----
+</td>
 
-### ✈️ Travelgo
-**A Modern Travel Booking & Planning Platform**
+<td width="50%" align="center">
 
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<h3>✈️ Travelgo</h3>
+
+<img src="https://img.shields.io/badge/TRAVEL-Project-8A2BE2?style=for-the-badge"/>
+
+<p>A modern travel booking and planning platform.</p>
+
+<img src="https://skillicons.dev/icons?i=typescript,react"/>
+
+<br/><br/>
 
 <a href="https://github.com/abhishek-mishra16/Travelgo">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore_Project-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
----
+</td>
+</tr>
 
-### 📝 NoteMint
-**AI-Powered Notes Summarization Application**
+<tr>
+<td width="50%" align="center">
 
-<img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<h3>📝 NoteMint</h3>
+
+<img src="https://img.shields.io/badge/AI-Project-8A2BE2?style=for-the-badge"/>
+
+<p>AI-powered notes summarization application.</p>
+
+<img src="https://skillicons.dev/icons?i=javascript,css"/>
+
+<br/><br/>
 
 <a href="https://github.com/abhishek-mishra16/NoteMint">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore_Project-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
----
+</td>
 
-### 🎯 FocusFlow
-**Productivity & Activity Tracking Application**
+<td width="50%" align="center">
 
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+<h3>🎯 FocusFlow</h3>
+
+<img src="https://img.shields.io/badge/PRODUCTIVITY-Project-8A2BE2?style=for-the-badge"/>
+
+<p>A task and activity tracking application.</p>
+
+<img src="https://skillicons.dev/icons?i=typescript"/>
+
+<br/><br/>
 
 <a href="https://github.com/abhishek-mishra16/FocusFlow">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore_Project-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
----
+</td>
+</tr>
 
-### 🌍 Atlasclock
-**World Clock & Multiple Time Zone Application**
+<tr>
+<td width="50%" align="center">
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<h3>🌍 Atlasclock</h3>
+
+<img src="https://img.shields.io/badge/WEB-Project-8A2BE2?style=for-the-badge"/>
+
+<p>A world clock application for multiple time zones.</p>
+
+<img src="https://skillicons.dev/icons?i=javascript"/>
+
+<br/><br/>
 
 <a href="https://github.com/abhishek-mishra16/Atlasclock">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore_Project-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
----
+</td>
 
-### 📚 VocabNest
-**Interactive Vocabulary Learning Platform**
+<td width="50%" align="center">
 
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<h3>📚 VocabNest</h3>
+
+<img src="https://img.shields.io/badge/EDUCATION-Project-8A2BE2?style=for-the-badge"/>
+
+<p>An interactive vocabulary learning platform.</p>
+
+<img src="https://skillicons.dev/icons?i=javascript"/>
+
+<br/><br/>
 
 <a href="https://github.com/abhishek-mishra16/VocabNest">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Explore_Project-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
 
-</div>
+</td>
+</tr>
+</table>
 
 ---
 ## 📊 GitHub Analytics Dashboard
@@ -194,27 +239,6 @@ I enjoy building modern web applications, exploring emerging technologies and tu
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=abhishek-mishra16&theme=discord&no-frame=true&no-bg=true&margin-w=5&column=6" width="100%"/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=abhishek-mishra16&bg_color=0D1117&color=00D9FF&line=BB86FC&point=FFFFFF&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
----
 
 ## 🐍 GitHub Contribution Snake
 

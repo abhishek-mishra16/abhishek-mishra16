@@ -106,6 +106,8 @@ I enjoy building modern web applications, exploring emerging technologies and tu
 
 ## 🚀 Featured Projects
 
+## 🚀 Projects That I've Built
+
 <table>
 <tr>
 <td width="50%" align="center">

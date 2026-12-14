@@ -24,29 +24,50 @@
 
 ## 👨‍💻 About Me
 
-```javascript
-const abhishek = {
-    name: "Abhishek Mishra",
-    role: "Student Developer",
-    location: "Lucknow, India 🇮🇳",
+<table>
+<tr>
+<td width="60%" valign="top">
 
-    interests: [
-        "Full Stack Development",
-        "Artificial Intelligence",
-        "Backend Development",
-        "Problem Solving"
-    ],
+### Hey, I'm Abhishek! 👋
 
-    currentlyLearning: [
-        "React & Next.js",
-        "Backend Architecture",
-        "AI Integration"
-    ],
+I'm a passionate Student Developer from **Lucknow, India 🇮🇳**
 
-    goal: "Building impactful real-world applications 🚀"
-};
-```
+I enjoy building modern web applications, exploring emerging technologies and turning creative ideas into real-world projects.
 
+- 💻 Full Stack Development
+- 🤖 Artificial Intelligence
+- ⚙️ Backend Development
+- 🧠 Problem Solving
+- 🚀 Building innovative projects
+
+</td>
+
+<td width="40%" valign="top">
+
+### ⚡ Developer Profile
+
+| | |
+|---|---|
+| 👨‍💻 Role | Student Developer |
+| 📍 Location | Lucknow, India |
+| 🌐 Focus | Full Stack Development |
+| 🤖 Interest | AI & Technology |
+| 🚀 Goal | Building Real Products |
+
+</td>
+</tr>
+</table>
+
+### 🎯 Currently Learning
+
+<p>
+<img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white"/>
+<img src="https://img.shields.io/badge/AI-8A2BE2?style=for-the-badge"/>
+</p>
+
+---
 - 💻 Passionate about building modern web applications.
 - 🚀 Love transforming ideas into real-world products.
 - 🤖 Exploring AI-powered applications.

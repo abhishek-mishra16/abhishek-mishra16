@@ -106,103 +106,78 @@ I enjoy building modern web applications, exploring emerging technologies and tu
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+<div align="center">
 
-<h3>🛡️ ScamShield</h3>
+### 🛡️ ScamShield
+**Backend API for Scam Detection & Prevention**
 
-Backend API focused on scam detection and prevention.
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
 
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-
-<br/><br/>
-
-<a href="https://github.com/abhishek-mishra16/ScamSheild-backend">🔗 View Project</a>
-
-</td>
-
-<td width="50%">
-
-<h3>✈️ Travelgo</h3>
-
-A travel booking and planning platform.
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/>
-
-<br/><br/>
-
-<a href="https://github.com/abhishek-mishra16/Travelgo">🔗 View Project</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-<h3>📝 NoteMint</h3>
-
-AI-powered notes summarization project.
-
-<img src="https://img.shields.io/badge/AI-8A2BE2?style=flat-square"/>
-<img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3"/>
-
-<br/><br/>
-
-<a href="https://github.com/abhishek-mishra16/NoteMint">🔗 View Project</a>
-
-</td>
-
-<td width="50%">
-
-<h3>🎯 FocusFlow</h3>
-
-A task and activity tracking application.
-
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript"/>
-
-<br/><br/>
-
-<a href="https://github.com/abhishek-mishra16/FocusFlow">🔗 View Project</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-<h3>🌍 Atlasclock</h3>
-
-A world clock application for multiple time zones.
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-
-<br/><br/>
-
-<a href="https://github.com/abhishek-mishra16/Atlasclock">🔗 View Project</a>
-
-</td>
-
-<td width="50%">
-
-<h3>📚 VocabNest</h3>
-
-An interactive vocabulary learning platform.
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-
-<br/><br/>
-
-<a href="https://github.com/abhishek-mishra16/VocabNest">🔗 View Project</a>
-
-</td>
-</tr>
-</table>
+<a href="https://github.com/abhishek-mishra16/ScamSheild-backend">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 ---
 
+### ✈️ Travelgo
+**A Modern Travel Booking & Planning Platform**
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+
+<a href="https://github.com/abhishek-mishra16/Travelgo">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+---
+
+### 📝 NoteMint
+**AI-Powered Notes Summarization Application**
+
+<img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+
+<a href="https://github.com/abhishek-mishra16/NoteMint">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+---
+
+### 🎯 FocusFlow
+**Productivity & Activity Tracking Application**
+
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
+
+<a href="https://github.com/abhishek-mishra16/FocusFlow">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+---
+
+### 🌍 Atlasclock
+**World Clock & Multiple Time Zone Application**
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+
+<a href="https://github.com/abhishek-mishra16/Atlasclock">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+---
+
+### 📚 VocabNest
+**Interactive Vocabulary Learning Platform**
+
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+
+<a href="https://github.com/abhishek-mishra16/VocabNest">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+---
 ## 📊 GitHub Analytics Dashboard
 
 <div align="center">
